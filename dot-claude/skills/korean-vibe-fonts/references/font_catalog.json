@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-07-31",
+  "verified_on": "2026-12-02",
   "license_policy": {
     "naver": "Naver says its fonts are free for all users including companies and can be used commercially except selling the font itself for a fee.",
     "woowa": "Woowa Brothers says its Baemin fonts are free for all users including individuals and companies, may be modified and redistributed, and may not be sold as font files by themselves.",
@@ -849,6 +849,125 @@
       "tone_note": "정돈된 손글씨 느낌. 일기, 후기, 작은 브랜드 메모 섹션에 잘 맞는다.",
       "best_for_ko": ["다이어리형 섹션", "리뷰 인용문", "소규모 라이프스타일 브랜드", "따뜻한 CTA"],
       "avoid_for_ko": ["강한 프로모션", "운영툴 UI"],
+      "stability_bonus": 0
+    },
+    {
+      "id": "neujoh",
+      "name": "느좋체 (Neujoh)",
+      "provider": "Neujot (Pretendard 기반, 눈누 배포)",
+      "license": "SIL OFL 1.1",
+      "source_page": "https://noonnu.cc/font_page/1966",
+      "license_page": "https://noonnu.cc/font_page/1966",
+      "stylesheet_url": null,
+      "integration": {
+        "style_tag": "<style>\n@font-face {\n  font-family: \"Neujoh\";\n  font-weight: 400;\n  font-display: swap;\n  src: url(\"https://cdn.jsdelivr.net/gh/Project-Noonnu/2610081905@r/r/느좋체R.woff2\") format(\"woff2\");\n}\n@font-face {\n  font-family: \"Neujoh\";\n  font-weight: 700;\n  font-display: swap;\n  src: url(\"https://cdn.jsdelivr.net/gh/Project-Noonnu/2610081905@r/r/느좋체B.woff2\") format(\"woff2\");\n}\n</style>",
+        "css_import": "/* Neujoh uses @font-face declarations from Noonnu's CDN. See style_tag. */",
+        "setup_note": "장평과 자간이 글꼴 안에 이미 줄어 있으므로 letter-spacing·가로 비율을 추가로 줄이지 않는다. 영상·이미지 작업용 TTF(느좋체R/B)는 눈누 페이지에서 받는다. 굵기는 400, 700 두 가지. v1.309 기준 영문 소문자 i 글리프가 왼쪽으로 치우쳐 있어 i 뒤가 벌어져 보인다(예: Aside). 영문 단어가 큰 제목에 들어가면 미리 확인한다."
+      },
+      "application": {
+        "body_family": "\"Neujoh\", \"Pretendard Variable\", Pretendard, \"Apple SD Gothic Neo\", \"Malgun Gothic\", sans-serif",
+        "body_weight": 400,
+        "heading_family": "\"Neujoh\", \"Pretendard Variable\", Pretendard, \"Apple SD Gothic Neo\", \"Malgun Gothic\", sans-serif",
+        "heading_weight": 700
+      },
+      "roles": ["heading", "accent"],
+      "tags": ["condensed", "modern", "display", "video", "subtitle", "youth", "poster", "hero", "impact"],
+      "tone_note": "프리텐다드를 장평·자간을 줄여 길쭉하게 다듬은 요즘 릴스 자막 폰트. 손대지 않아도 촘촘하고 세련된 세로형 리듬이 나온다.",
+      "best_for_ko": ["릴스·쇼츠 자막", "유튜브 썸네일 제목", "포스터풍 모션그래픽", "카드뉴스 큰 제목"],
+      "avoid_for_ko": ["긴 본문 문단", "작은 크기의 설명문(글자가 좁아 읽기 피곤함)"],
+      "stability_bonus": 2
+    },
+    {
+      "id": "hs-jiptokki",
+      "name": "HS집토끼체",
+      "provider": "토끼네활자공장 (HS)",
+      "license": "OFL 계열 무료 (상업 사용·BI/CI 가능, 폰트 파일 유료 판매 금지)",
+      "source_page": "https://blog.naver.com/hp0/222605164754",
+      "license_page": "https://blog.naver.com/hp0/222895286224",
+      "stylesheet_url": "https://cdn.jsdelivr.net/gh/fonts-archive/HSJiptokkiBlack/subsets/HSJiptokkiBlack-dynamic-subset.css",
+      "integration": {
+        "html_link": "<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/gh/fonts-archive/HSJiptokkiBlack/subsets/HSJiptokkiBlack-dynamic-subset.css\" type=\"text/css\">\n<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/gh/fonts-archive/HSJiptokkiRound/subsets/HSJiptokkiRound-dynamic-subset.css\" type=\"text/css\">",
+        "css_import": "@import url(\"https://cdn.jsdelivr.net/gh/fonts-archive/HSJiptokkiBlack/subsets/HSJiptokkiBlack-dynamic-subset.css\");\n@import url(\"https://cdn.jsdelivr.net/gh/fonts-archive/HSJiptokkiRound/subsets/HSJiptokkiRound-dynamic-subset.css\");",
+        "setup_note": "Black과 Round 두 가족. 동글한 버전은 font-family \"HSJiptokki Round\" 로 쓴다."
+      },
+      "application": {
+        "heading_family": "\"HSJiptokki Black\", \"HSJiptokki Round\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", sans-serif",
+        "heading_weight": 400
+      },
+      "roles": ["heading", "accent"],
+      "tags": ["cute", "playful", "display", "bold", "youth", "friendly", "hero"],
+      "tone_note": "통통하고 동글한 두꺼운 고딕. 사진 위에 올려도 잘 읽히는 귀여운 썸네일 제목용.",
+      "best_for_ko": ["귀여운 썸네일 제목", "SNS 카드 제목", "키즈·반려동물 콘텐츠", "이벤트 배지"],
+      "avoid_for_ko": ["본문", "진지한 기업·기관 페이지"],
+      "stability_bonus": 1
+    },
+    {
+      "id": "hs-summer",
+      "name": "HS여름물빛체",
+      "provider": "토끼네활자공장 (HS)",
+      "license": "개인·상업 전면 무료 (수정·재배포 가능, 폰트 파일 유료 판매 금지)",
+      "source_page": "https://blog.naver.com/hp0/221059577653",
+      "license_page": "https://blog.naver.com/hp0/221059577653",
+      "stylesheet_url": "https://cdn.jsdelivr.net/gh/fonts-archive/HSSummer/subsets/HSSummer-dynamic-subset.css",
+      "integration": {
+        "html_link": "<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/gh/fonts-archive/HSSummer/subsets/HSSummer-dynamic-subset.css\" type=\"text/css\">",
+        "css_import": "@import url(\"https://cdn.jsdelivr.net/gh/fonts-archive/HSSummer/subsets/HSSummer-dynamic-subset.css\");"
+      },
+      "application": {
+        "heading_family": "\"HSSummer\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", sans-serif",
+        "heading_weight": 400
+      },
+      "roles": ["heading", "accent"],
+      "tags": ["handwritten", "lifestyle", "soft", "youth", "warm", "personal", "freeform"],
+      "tone_note": "글자 높이가 들쭉날쭉한 청량한 손글씨. 카페 나들이, 여행 브이로그처럼 산뜻한 분위기의 포인트용.",
+      "best_for_ko": ["여행·카페 브이로그 자막 포인트", "여름 시즌 SNS 카드", "감성 썸네일 한 줄"],
+      "avoid_for_ko": ["본문", "정보가 많은 표·UI"],
+      "stability_bonus": 0
+    },
+    {
+      "id": "memoment-kkukkuk",
+      "name": "메모먼트 꾹꾹체",
+      "provider": "메모먼트 (memoment)",
+      "license": "개인·상업 무료 (인쇄물·SNS·유튜브). 폰트 파일 수정·재배포·판매 금지, 웹폰트 미제공·웹 임베딩 불가",
+      "source_page": "https://www.memoment.kr/font",
+      "license_page": "https://www.memoment.kr/font",
+      "stylesheet_url": null,
+      "integration": {
+        "setup_note": "웹폰트·CDN이 없고 웹 임베딩이 금지돼 있다. 메모먼트 계정으로 로그인해 PC에서 받은 뒤 이미지·영상·인쇄물 제작에만 쓴다. 폰트 파일을 저장소나 블로그에 올리지 않는다."
+      },
+      "application": {
+        "heading_family": "\"Memoment Kkukkukk\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", sans-serif",
+        "heading_weight": 400
+      },
+      "roles": ["accent"],
+      "tags": ["handwritten", "cute", "cozy", "soft", "personal", "lifestyle"],
+      "tone_note": "펜으로 꾹꾹 눌러 쓴 듯한 다꾸 감성 손글씨. 파스텔 색과 잘 어울린다.",
+      "best_for_ko": ["다꾸·홈오피스·집꾸미기 이미지", "SNS 카드 포인트 문구", "이모티콘·스티커"],
+      "avoid_for_ko": ["웹페이지 글꼴(임베딩 금지)", "본문"],
+      "automatic_webfont_recommendation": false,
+      "stability_bonus": 0
+    },
+    {
+      "id": "imcre-soojin",
+      "name": "아임크리수진체",
+      "provider": "(주)발렌타인드림 아임크리",
+      "license": "비상업·상업 무료 (인쇄·웹·영상·임베딩·포장지·BI/CI 가능). 폰트 파일 수정·복제 배포와 유료 판매 금지",
+      "source_page": "https://drive.google.com/drive/folders/1E-ERh7Ee4CZRVZun71m7B8S6FIwHCCct",
+      "license_page": "https://drive.google.com/drive/folders/1E-ERh7Ee4CZRVZun71m7B8S6FIwHCCct",
+      "stylesheet_url": null,
+      "integration": {
+        "setup_note": "공식 CDN이 없다. 구글 드라이브에서 ImcreSoojin.ttf/otf를 받아 내 사이트 서버에만 올려 쓴다(임베딩 허용). 폰트 파일을 공개 저장소·CDN으로 재배포하지 않는다."
+      },
+      "application": {
+        "heading_family": "\"ImcreSoojin\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", sans-serif",
+        "heading_weight": 400
+      },
+      "roles": ["heading", "accent"],
+      "tags": ["cute", "warm", "cozy", "friendly", "family", "handwritten", "lifestyle"],
+      "tone_note": "네모 반듯한 고딕에 곡선을 더한 마카 느낌. 귀엽지만 잘 읽힌다.",
+      "best_for_ko": ["나들이·육아·일상 기록", "따뜻한 SNS 카드 제목", "키즈·가족형 소개 이미지"],
+      "avoid_for_ko": ["진지한 B2B·기관 페이지", "긴 본문"],
+      "automatic_webfont_recommendation": false,
       "stability_bonus": 0
     }
   ]

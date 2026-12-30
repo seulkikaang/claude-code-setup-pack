@@ -1,5 +1,5 @@
 # Source
 
 - Repository: https://github.com/seulkikaang/korean-vibe-fonts
-- Commit: 4d1db40d39815658e6051986f6cf815284aac087
-- Imported: 2026-09-10
+- Commit: e2db90d7ba6a0339ea56a4abf232460c6fcb27b7
+- Imported: 2026-12-02

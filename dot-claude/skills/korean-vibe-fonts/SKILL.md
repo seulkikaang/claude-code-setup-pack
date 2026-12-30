@@ -41,6 +41,7 @@ Default profile heuristics:
 - Editorial / brand story: `MaruBuri`, `Hahmlet`, `Noto Serif KR`, `Gowun Batang`
 - Playful / community / cozy: `NanumSquareRound`, `Gowun Dodum`, `Jua`, `Single Day`
 - Impact / campaign / promo: `Black Han Sans`, `Do Hyeon`, `여기어때 잘난체`, `Gmarket Sans`, `NanumSquare Neo`
+- Video subtitles / thumbnails / SNS cards: `느좋체 (Neujoh)` for the tall condensed reels-subtitle look, `HS집토끼체` for chubby cute titles, `HS여름물빛체` / `아임크리수진체` / `메모먼트 꾹꾹체` as warm accents
 
 ### 2. Keep the font system small
 
@@ -151,6 +152,8 @@ code, pre, kbd, samp { font-family: var(--font-code); }
 - If the user wants "retro", "street", or "poster", push the energy into headings first and keep the body clean.
 - If the user wants "cozy" or "handmade", keep the body readable and use handwriting fonts as accents.
 - If the user wants "developer", "AI", "dashboard", or "tooling", include `NanumGothicCoding` for code areas.
+- `느좋체` already has tightened width and tracking. Do not add negative letter-spacing or horizontal squeeze on top of it.
+- `메모먼트 꾹꾹체` has no webfont and forbids web embedding; `아임크리수진체` has no CDN and forbids redistributing the file. Use them for images, video, and print, or self-host 아임크리수진체 on the user's own server only.
 - If no clear vibe is provided, default to `Wanted Sans Variable` or `Pretendard Variable` for body and `SUITE Variable`, `NanumSquare Neo`, or the same family for headings.
 
 ## Resources

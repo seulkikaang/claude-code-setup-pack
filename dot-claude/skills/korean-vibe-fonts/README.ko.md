@@ -25,14 +25,15 @@
 
 - [https://seulkikaang.github.io/korean-vibe-fonts/](https://seulkikaang.github.io/korean-vibe-fonts/)
 
-현재 464개 한글 웹폰트 항목을 상황별/느낌별로 볼 수 있습니다. 정보 많은 대시보드, 부드러운 금융/헬스케어, 배민 로컬 캠페인, 레트로 포스터, 브랜드 스토리, 키즈 교육, 공공 안내처럼 17개 상황 프리셋도 함께 넣었습니다.
+현재 469개 한글 웹폰트 항목을 상황별/느낌별로 볼 수 있습니다. 릴스·숏폼 자막, 귀여운 SNS 썸네일, 정보 많은 대시보드, 부드러운 금융/헬스케어, 배민 로컬 캠페인, 레트로 포스터, 브랜드 스토리, 키즈 교육, 공공 안내처럼 19개 상황 프리셋도 함께 넣었습니다.
 
 ## 🆕 최근 업데이트
 
-- 실전에서 바로 고르기 좋은 큐레이션 폰트 35개를 정리했습니다.
+- 2026-12: 썸네일·숏폼 영상 제작자가 많이 쓰는 폰트 5개를 추가했습니다. 릴스 자막용 길쭉한 `느좋체`, `HS집토끼체`, `HS여름물빛체`, `메모먼트 꾹꾹체`, `아임크리수진체`와 상황 프리셋 2개(`릴스·숏폼 자막`, `귀여운 SNS 썸네일·다꾸`)입니다. 메모먼트 꾹꾹체와 아임크리수진체는 CDN이 없고 폰트 파일 재배포가 금지라 이미지·영상용으로 표시했고, 웹폰트 자동 추천에서는 뺐습니다.
+- 실전에서 바로 고르기 좋은 큐레이션 폰트를 정리했습니다(현재 40개).
 - [fonts-archive](https://github.com/fonts-archive)를 넓게 훑어, 564개 repo 중 웹폰트 CSS와 상업 사용/open-license 신호가 함께 확인된 429개를 추가했습니다.
 - 조건부/비상업/불명확/개인용/구매 필요 신호가 있는 135개 repo는 제외했습니다.
-- [references/font_decision_guide.json](./references/font_decision_guide.json)에 17개 상황별 선택 기준을 추가했습니다.
+- [references/font_decision_guide.json](./references/font_decision_guide.json)에 상황별 선택 기준을 추가했습니다(현재 19개).
 - GitHub Pages용 [index.html](./index.html)을 추가해 저장소 루트 페이지가 바로 소개 페이지로 열리게 했습니다.
 
 ## 🙋 이건 누가 쓰면 좋나요?
@@ -253,7 +254,7 @@ python3 scripts/recommend_font.py --theme "귀엽고 발랄한 커뮤니티 앱"
 
 소개 페이지에는 아래 두 목록을 합쳐 표시합니다.
 
-- [references/font_catalog.json](./references/font_catalog.json)의 큐레이션 폰트 35개
+- [references/font_catalog.json](./references/font_catalog.json)의 큐레이션 폰트 40개
 - [references/fonts_archive_commercial.json](./references/fonts_archive_commercial.json)의 fonts-archive 확장 폰트 429개
 
 ### 본문과 제목에 두루 쓰기 좋은 폰트
@@ -303,6 +304,14 @@ python3 scripts/recommend_font.py --theme "귀엽고 발랄한 커뮤니티 앱"
 - `Gaegu`: 낙서 같은 자유로움이 있어서 실험적이고 장난스러운 포인트용으로 좋습니다.
 - `Single Day`: 정돈된 손글씨 느낌으로 일기, 후기, 작은 브랜드 메모 섹션에 잘 어울립니다.
 
+### 썸네일·릴스 자막·SNS 카드용 폰트
+
+- `느좋체`: 프리텐다드의 장평과 자간을 미리 줄여 둔 폰트입니다. 요즘 릴스에서 자주 보이는 길쭉한 자막이 바로 나옵니다. 더 좁히지 않고 그대로 씁니다.
+- `HS집토끼체`: 통통하고 동글한 두꺼운 고딕입니다(Black, Round). 사진 위 귀여운 썸네일 제목에 잘 읽힙니다.
+- `HS여름물빛체`: 글자 높이가 들쭉날쭉한 청량한 손글씨입니다. 여행·카페 브이로그에 어울립니다.
+- `메모먼트 꾹꾹체`: 꾹꾹 눌러 쓴 다꾸 감성 손글씨입니다. 웹폰트가 없고 웹 임베딩이 금지라 이미지·영상·인쇄물에만 씁니다.
+- `아임크리수진체`: 네모 반듯한 고딕에 곡선을 더한 마카 느낌입니다. 따뜻한 일상 기록에 좋습니다. 내 서버에만 올리고 파일을 재배포하지 않습니다.
+
 큐레이션된 메타데이터와 공식 링크는 [references/font_catalog.json](./references/font_catalog.json)에서 볼 수 있습니다.
 
 fonts-archive 전체 스윕 결과는 [references/fonts_archive_commercial.json](./references/fonts_archive_commercial.json)에 따로 정리했습니다. 현재 웹폰트 CSS와 상업 사용/open-license 신호가 같이 확인된 429개 repo를 포함하고, 조건부/비상업/불명확/구매 필요 신호가 있는 135개 repo는 제외했습니다.
@@ -325,6 +334,10 @@ fonts-archive 전체 스윕 결과는 [references/fonts_archive_commercial.json]
 | LINE | `LINE Seed Sans KR` | [원본](https://seed.line.me/), [라이선스](https://github.com/line/seed/blob/main/OFL.txt) |
 | Gmarket | `Gmarket Sans` | [원본/라이선스](https://corp.gmarket.com/fonts/) |
 | 여기어때 | `여기어때 잘난체` | [원본](https://www.goodchoice.kr/font/mobile), [라이선스 PDF](https://image.goodchoice.kr/images/jalnan_font/jalnan-font-190124ver.pdf) |
+| 느좋체 제작자(눈누 배포) | `느좋체`, 프리텐다드 기반, SIL OFL 1.1 | [원본/라이선스](https://noonnu.cc/font_page/1966) |
+| 토끼네활자공장 (HS) | `HS집토끼체`, `HS여름물빛체` | [HS집토끼체](https://blog.naver.com/hp0/222605164754), [HS여름물빛체](https://blog.naver.com/hp0/221059577653), 웹폰트는 [fonts-archive](https://github.com/fonts-archive/HSJiptokkiBlack) |
+| 메모먼트 | `메모먼트 꾹꾹체` | [원본/라이선스](https://www.memoment.kr/font) |
+| 아임크리 ((주)발렌타인드림) | `아임크리수진체` | [다운로드/사용범위 문서](https://drive.google.com/drive/folders/1E-ERh7Ee4CZRVZun71m7B8S6FIwHCCct) |
 
 주의: 이 패키지는 추천을 위해 상업 사용/open-license 신호를 기록합니다. 폰트 파일 자체를 재배포하거나 중요한 상용 브랜드 시스템에 넣기 전에는 각 카탈로그 항목의 원본 라이선스 페이지를 다시 확인하세요.
 
