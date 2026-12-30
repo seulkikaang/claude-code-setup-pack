@@ -23,13 +23,14 @@ Browse the visual font showcase here:
 
 - [https://seulkikaang.github.io/korean-vibe-fonts/](https://seulkikaang.github.io/korean-vibe-fonts/)
 
-The page shows 464 commercially oriented Korean webfont entries, grouped by situation and vibe. It includes 17 situation presets such as dense dashboards, soft fintech onboarding, Baemin local campaigns, retro posters, editorial stories, kids education, and public notices.
+The page shows 469 commercially oriented Korean webfont entries, grouped by situation and vibe. It includes 19 situation presets such as reels subtitles, cute SNS thumbnails, dense dashboards, soft fintech onboarding, Baemin local campaigns, retro posters, editorial stories, kids education, and public notices.
 
 ## 🆕 Latest update
 
-- Added a 35-font curated catalog covering practical UI sans, editorial serifs, Baemin-style display fonts, handwriting accents, and code typography.
+- 2026-12: Added five creator favourites for thumbnails and short-form video: `느좋체 (Neujoh)` for condensed reels subtitles, `HS집토끼체`, `HS여름물빛체`, `메모먼트 꾹꾹체`, and `아임크리수진체`, plus two presets (`릴스·숏폼 자막`, `귀여운 SNS 썸네일·다꾸`). Memoment and I'mcre fonts have no CDN and forbid redistributing the font file, so they are marked image/video-first and are not auto-recommended as webfonts.
+- Added a curated catalog (now 40 fonts) covering practical UI sans, editorial serifs, Baemin-style display fonts, handwriting accents, and code typography.
 - Added a broad [fonts-archive](https://github.com/fonts-archive) sweep: 564 repositories scanned, 429 included with webfont CSS and commercial-use/open-license signals, 135 excluded for unclear, conditional, personal-only, noncommercial, or purchase-only signals.
-- Added [references/font_decision_guide.json](./references/font_decision_guide.json) with 17 situation-first presets for choosing body, heading, and code fonts.
+- Added [references/font_decision_guide.json](./references/font_decision_guide.json) with situation-first presets (now 19) for choosing body, heading, and code fonts.
 - Published the static showcase through GitHub Pages and added `index.html` so the repository root opens the showcase directly.
 
 ## 💡 What it does
@@ -204,7 +205,7 @@ These are the fonts currently included in the package.
 
 The live page combines:
 
-- 35 curated fonts in [references/font_catalog.json](./references/font_catalog.json)
+- 40 curated fonts in [references/font_catalog.json](./references/font_catalog.json)
 - 429 fonts-archive entries in [references/fonts_archive_commercial.json](./references/fonts_archive_commercial.json)
 
 ### Great for body text and headings
@@ -254,6 +255,14 @@ The live page combines:
 - `Gaegu`: doodle-like and playful. Good for experimental accents.
 - `Single Day`: tidy handwritten tone for diary-like notes and warm brand moments.
 
+### Thumbnails, reels subtitles, and SNS cards
+
+- `느좋체 (Neujoh)`: Pretendard with width and tracking already tightened. The tall, condensed subtitle look seen all over reels. Do not squeeze it further.
+- `HS집토끼체`: chubby rounded heavy gothic (Black and Round). Cute thumbnail titles that stay readable over photos.
+- `HS여름물빛체`: breezy handwriting with uneven letter heights. Travel and cafe vlogs.
+- `메모먼트 꾹꾹체`: pressed-pen diary handwriting. Images, video, and print only: no webfont and no web embedding allowed.
+- `아임크리수진체`: square gothic with marker-like curves. Warm everyday records. Self-host only; do not redistribute the file.
+
 For curated metadata, official source links, and stylesheet URLs, see [references/font_catalog.json](./references/font_catalog.json).
 
 For the broader fonts-archive sweep, see [references/fonts_archive_commercial.json](./references/fonts_archive_commercial.json). It currently includes 429 repositories with webfont CSS and explicit commercial-use/open-license signals, and excludes 135 repositories with unclear, conditional, personal-only, noncommercial, or purchase-only signals.
@@ -276,6 +285,10 @@ The catalog points back to the source page and license page for each curated fon
 | LINE | `LINE Seed Sans KR` | [source](https://seed.line.me/), [license](https://github.com/line/seed/blob/main/OFL.txt) |
 | Gmarket | `Gmarket Sans` | [source and license](https://corp.gmarket.com/fonts/) |
 | 여기어때 | `여기어때 잘난체` | [source](https://www.goodchoice.kr/font/mobile), [license PDF](https://image.goodchoice.kr/images/jalnan_font/jalnan-font-190124ver.pdf) |
+| Neujot (via Noonnu) | `느좋체 (Neujoh)`, based on Pretendard, SIL OFL 1.1 | [source and license](https://noonnu.cc/font_page/1966) |
+| 토끼네활자공장 (HS) | `HS집토끼체`, `HS여름물빛체` | [HS집토끼체](https://blog.naver.com/hp0/222605164754), [HS여름물빛체](https://blog.naver.com/hp0/221059577653), webfont via [fonts-archive](https://github.com/fonts-archive/HSJiptokkiBlack) |
+| memoment | `메모먼트 꾹꾹체` | [source and license](https://www.memoment.kr/font) |
+| I'mcre (Valentine Dream) | `아임크리수진체` | [download and license doc](https://drive.google.com/drive/folders/1E-ERh7Ee4CZRVZun71m7B8S6FIwHCCct) |
 
 License note: this package records commercial-use/open-license signals for recommendation purposes. Before redistributing font files or shipping a high-stakes production brand system, re-check the upstream license page linked in the catalog.
 

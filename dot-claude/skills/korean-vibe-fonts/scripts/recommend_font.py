@@ -89,6 +89,7 @@ TAG_LABELS = {
     "sporty": "스포티함",
     "startup": "스타트업",
     "story": "브랜드 스토리",
+    "subtitle": "영상 자막",
     "street": "스트리트/골목감",
     "support": "헬프/지원",
     "tech": "테크",
@@ -97,6 +98,7 @@ TAG_LABELS = {
     "trust": "신뢰감",
     "ui": "UI 중심",
     "versatile": "범용성",
+    "video": "영상/릴스",
     "warm": "온기",
     "wellness": "웰니스",
     "wavy": "물결감",
@@ -185,6 +187,8 @@ TAG_SYNONYMS = {
     "trust": ["trust", "신뢰", "공신력", "안정감"],
     "ui": ["ui", "인터페이스", "앱", "웹서비스"],
     "versatile": ["versatile", "범용", "어디든", "올라운드"],
+    "video": ["video", "영상", "릴스", "reels", "숏폼", "쇼츠", "shorts", "유튜브", "youtube", "썸네일", "모션그래픽"],
+    "subtitle": ["subtitle", "자막", "캡션 자막", "길쭉"],
     "warm": ["warm", "온기", "따뜻", "감성"],
     "wellness": ["wellness", "웰니스", "명상", "건강", "힐링"],
     "wavy": ["wavy", "꾸불", "구불", "꾸불림", "물결", "파마", "울렁"],
@@ -206,7 +210,7 @@ PROFILE_DEFS = {
     },
     "impact": {
         "label": "강한 캠페인/프로모션",
-        "tags": ["display", "impact", "poster", "promo", "campaign", "gaming", "music", "ecommerce", "sporty", "energetic", "condensed"]
+        "tags": ["display", "impact", "poster", "promo", "campaign", "gaming", "music", "ecommerce", "sporty", "energetic", "condensed", "video", "subtitle"]
     }
 }
 
@@ -223,12 +227,12 @@ PROFILE_RECIPES = {
     },
     "playful": {
         "body": ["line-seed-sans-kr", "bm-hanna-air", "nanum-square-round", "gowun-dodum", "nanum-square", "goorm-sans", "noto-sans-kr"],
-        "heading": ["line-seed-sans-kr", "yg-jalnan", "jua", "bm-kkubulim", "bm-euljiro", "bm-euljiro-10years-later", "bm-hanna-11yrs", "bm-hanna-pro", "yeon-sung", "kirang-haerang", "bm-hanna-air", "nanum-square-round", "single-day", "gaegu", "nanum-pen", "nanum-square"],
+        "heading": ["line-seed-sans-kr", "hs-jiptokki", "yg-jalnan", "jua", "bm-kkubulim", "bm-euljiro", "bm-euljiro-10years-later", "bm-hanna-11yrs", "bm-hanna-pro", "yeon-sung", "kirang-haerang", "bm-hanna-air", "nanum-square-round", "single-day", "hs-summer", "imcre-soojin", "memoment-kkukkuk", "gaegu", "nanum-pen", "nanum-square"],
         "code": []
     },
     "impact": {
         "body": ["wanted-sans-variable", "pretendard-variable", "gmarket-sans", "spoqa-han-sans-neo", "noto-sans-kr", "nanum-square", "ibm-plex-sans-kr"],
-        "heading": ["black-han-sans", "do-hyeon", "bm-euljiro", "bm-euljiro-10years-later", "bm-hanna-11yrs", "bm-hanna-pro", "bm-kkubulim", "yg-jalnan", "kirang-haerang", "suite-variable", "gmarket-sans", "nanum-square-neo", "jua", "wanted-sans-variable", "pretendard-variable"],
+        "heading": ["neujoh", "black-han-sans", "do-hyeon", "bm-euljiro", "bm-euljiro-10years-later", "bm-hanna-11yrs", "bm-hanna-pro", "bm-kkubulim", "yg-jalnan", "kirang-haerang", "suite-variable", "gmarket-sans", "nanum-square-neo", "jua", "wanted-sans-variable", "pretendard-variable"],
         "code": ["nanum-gothic-coding"]
     }
 }
@@ -411,6 +415,8 @@ def score_font(font: dict[str, Any], tags: set[str], role: str) -> int:
             score -= 8
         if tags.intersection({"campaign", "promo", "poster", "gaming", "music", "impact", "sporty", "ecommerce"}) and font_tags.intersection({"display", "impact", "poster", "promo", "condensed", "bold"}):
             score += 6
+        if tags.intersection({"video", "subtitle"}) and font_tags.intersection({"video", "subtitle"}):
+            score += 14
         if tags.intersection({"playful", "cute", "handwritten", "family", "community"}) and font_tags.intersection({"playful", "handwritten", "youth", "friendly", "cute"}):
             score += 6
         if tags.intersection({"wavy", "freeform"}) and font_tags.intersection({"wavy", "freeform"}):

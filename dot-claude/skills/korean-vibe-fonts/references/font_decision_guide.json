@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-07-31",
+  "verified_on": "2026-12-02",
   "purpose": "Situation-first Korean webfont decision guide for curated and fonts-archive-backed choices.",
   "rules": [
     "Pick body text first. The body font carries usability; the heading font carries mood.",
@@ -213,6 +213,30 @@
       "font_ids": ["nanum-gothic", "nanum-square", "noto-sans-kr", "fonts-archive-hakgyoansim-bareondotum", "fonts-archive-hakgyoansim-santteutdotum", "fonts-archive-chosun-sg"],
       "avoid": "멋보다 정보 전달이 먼저다. 제목만 살짝 또렷하게 하고 본문은 익숙한 산스로 둔다.",
       "sample": "누구나 읽는 안내"
+    },
+    {
+      "id": "reels-subtitle",
+      "label": "릴스·숏폼 자막",
+      "tone": "요즘 감성, 길쭉하고 촘촘한 세로형 리듬",
+      "best_when": "릴스·쇼츠·유튜브 자막, 영상 속 모션그래픽 제목, 썸네일 큰 글씨를 한 톤으로 맞출 때",
+      "body": "neujoh",
+      "heading": "neujoh",
+      "code": null,
+      "font_ids": ["neujoh", "pretendard-variable", "suite-variable", "hs-jiptokki"],
+      "avoid": "이미 좁은 글꼴이라 자간·장평을 더 줄이면 뭉개진다. 흰 글씨에 얇은 검은 외곽선, 강조 단어만 다른 색으로.",
+      "sample": "이 길쭉한 자막 뭐예요"
+    },
+    {
+      "id": "cute-sns-thumbnail",
+      "label": "귀여운 SNS 썸네일·다꾸",
+      "tone": "통통함, 손글씨 온기, 파스텔",
+      "best_when": "인스타 카드뉴스 표지, 블로그 썸네일, 일상·육아·다꾸 기록처럼 친근하게 눈에 띄어야 할 때",
+      "body": "pretendard-variable",
+      "heading": "hs-jiptokki",
+      "code": null,
+      "font_ids": ["hs-jiptokki", "imcre-soojin", "hs-summer", "memoment-kkukkuk", "pretendard-variable"],
+      "avoid": "손글씨 폰트를 두 개 이상 섞지 않는다. 메모먼트 꾹꾹체는 웹 임베딩 금지라 이미지·영상에만 쓴다.",
+      "sample": "오늘의 기록 한 장"
     }
   ]
 }
